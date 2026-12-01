@@ -1,7 +1,7 @@
 // Problem: Check if ransomNote can be constructed using magazine letters.
 // Approach: Store magazine character frequencies in an unordered_map.
 // Traverse ransomNote and check if each character is available.
-// Decrement frequency when used; return false if unavailable.
+// Decrement frequency when used; return false if unavailable, true if all are found.
 // Time Complexity: O(m+n) | Space Complexity: O(26)
 
 
